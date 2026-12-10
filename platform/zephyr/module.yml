@@ -4,7 +4,7 @@
 
 name: libdeca
 build:
-  depends:
+  # depends:
   #  - decadriver
   cmake: ./zephyr/
   kconfig: ./zephyr/Kconfig
